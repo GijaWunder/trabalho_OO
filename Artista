@@ -1,0 +1,5 @@
+pai: artista(id, nome, anosCarreira)
+
+filha
+cantor(generoMusical, album)
+atriz(oscar, filme ou personagem)
