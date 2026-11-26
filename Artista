@@ -1,5 +1,6 @@
 pai: artista(id, nome, anosCarreira)
 
 filha
-cantor(generoMusical, album)
-atriz(oscar, filme ou personagem)
+cantor(generoMusical, album) -> banda(integrantes)
+
+atriz(oscar, filme ou personagem) -> 
