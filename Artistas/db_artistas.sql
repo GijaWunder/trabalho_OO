@@ -1,7 +1,7 @@
 create table artistas(
     id INT AUTO_INCREMENT NOT NULL,
     
-    /*Tipo de artista: C(cantor), B(banda) e A(ator)*/
+    /*Tipo de artista: C(cantor), B(banda), D(dublador) e A(ator)*/
     tipo VARCHAR(1) NOT NULL,
     
     /*oq todos tem em comum*/
