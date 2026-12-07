@@ -2,7 +2,7 @@
 
 require_once("Artista.php");
 
-abstract class Dublador extends Artista {
+class Dublador extends Artista {
 
     //Atributos
     protected string $atuacao;

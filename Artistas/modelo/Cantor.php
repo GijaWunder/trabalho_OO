@@ -2,7 +2,7 @@
 
 require_once("Artista.php");
 
-abstract class Cantor extends Artista {
+class Cantor extends Artista {
 
     //Atributos
     protected string $generoMusical;

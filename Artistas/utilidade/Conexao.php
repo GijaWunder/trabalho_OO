@@ -19,11 +19,12 @@ class Conexao {
                     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
                 );
 
+            //arrumar
             self::$conexao = new PDO(
                 "mysql:host=localhost:3306;dbname=profissao",
                 "root",
-                "bancodedados",
-                $opcoes
+                //"$Bancodedados26", 
+                //$opcoes
             );
 
         }    
