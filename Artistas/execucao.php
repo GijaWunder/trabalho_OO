@@ -40,7 +40,7 @@ do {
 
             case 2:
             $cantor = new Cantor();
-            $cantor->setNome(readline("Informe o nome da(o) cantora(o): \n"));
+            $cantor->setNome(readline("Informe o nome artístico da(o) cantora(o): \n"));
             $cantor->setAnosCarreira((int)readline("Informe os anos de carreira da(o) cantora(o): \n"));
             $cantor->setNacionalidade(readline("Informe a nacionalidade da(o) cantora(o): \n"));
             $cantor->setGeneroMusical(readline("Informe o gênero musical: \n"));
